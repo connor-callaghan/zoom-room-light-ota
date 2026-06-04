@@ -1,0 +1,68 @@
+{
+  "files": [
+    {
+      "path": "boot.py",
+      "sha256": "872ef3caa5eec7f19700cb4eb50b692791f29d5c76f1f8a5d879c43020b819ff",
+      "size": 127,
+      "url": "https://connor-callaghan.github.io/zoom-room-light-ota/firmware/68d5d781975a908bd2701e93137c9dd46d7b12ae/boot.py"
+    },
+    {
+      "path": "config.py",
+      "sha256": "6afa2484df3e7331ccd8527e5a01f6236eb91b633da10b8df7d48179b3da7e2f",
+      "size": 1704,
+      "url": "https://connor-callaghan.github.io/zoom-room-light-ota/firmware/68d5d781975a908bd2701e93137c9dd46d7b12ae/config.py"
+    },
+    {
+      "path": "led_strip.py",
+      "sha256": "42dc898460e8d76df704bd4ec3dc591a9f9ddf0a3a056f04901b249741968842",
+      "size": 6078,
+      "url": "https://connor-callaghan.github.io/zoom-room-light-ota/firmware/68d5d781975a908bd2701e93137c9dd46d7b12ae/led_strip.py"
+    },
+    {
+      "path": "main.py",
+      "sha256": "c9a95011652d60540be927bc8773d1e8fa5aaa571901e84eb5634769bcbf4f19",
+      "size": 11329,
+      "url": "https://connor-callaghan.github.io/zoom-room-light-ota/firmware/68d5d781975a908bd2701e93137c9dd46d7b12ae/main.py"
+    },
+    {
+      "path": "ota_client.py",
+      "sha256": "abf98d996e3d8f2e1b37f46af153f5165557f0866887ca52effe2f3b94a00e71",
+      "size": 6760,
+      "url": "https://connor-callaghan.github.io/zoom-room-light-ota/firmware/68d5d781975a908bd2701e93137c9dd46d7b12ae/ota_client.py"
+    },
+    {
+      "path": "serial_protocol.py",
+      "sha256": "3a7d901fc5928569db57375e0849f4dc78b361ac0229ea91cf580eeeb99bcd00",
+      "size": 3216,
+      "url": "https://connor-callaghan.github.io/zoom-room-light-ota/firmware/68d5d781975a908bd2701e93137c9dd46d7b12ae/serial_protocol.py"
+    },
+    {
+      "path": "state_client.py",
+      "sha256": "6afe4149e862ebd3062f80338ce5903cd885ade106a99ddb0d9e5a466d0a69fa",
+      "size": 515,
+      "url": "https://connor-callaghan.github.io/zoom-room-light-ota/firmware/68d5d781975a908bd2701e93137c9dd46d7b12ae/state_client.py"
+    },
+    {
+      "path": "state_mapper.py",
+      "sha256": "2a474edbaf7872d1eb040a4767cf77e6e5a7d4adfe27d408dc37f4a1d7402788",
+      "size": 2277,
+      "url": "https://connor-callaghan.github.io/zoom-room-light-ota/firmware/68d5d781975a908bd2701e93137c9dd46d7b12ae/state_mapper.py"
+    },
+    {
+      "path": "telemetry.py",
+      "sha256": "dda6eca753d00e988a10e4176d086815d659c0cda1624b4b36b76a4b76040fed",
+      "size": 1947,
+      "url": "https://connor-callaghan.github.io/zoom-room-light-ota/firmware/68d5d781975a908bd2701e93137c9dd46d7b12ae/telemetry.py"
+    },
+    {
+      "path": "wifi_connect.py",
+      "sha256": "8e19a43d11914ec6e91927b9f06fce1dc7a06922feb6d5311a89f5d2a5b79246",
+      "size": 530,
+      "url": "https://connor-callaghan.github.io/zoom-room-light-ota/firmware/68d5d781975a908bd2701e93137c9dd46d7b12ae/wifi_connect.py"
+    }
+  ],
+  "generated_at": "2026-06-04T21:28:50Z",
+  "reset": true,
+  "schema": 1,
+  "version": "68d5d781975a908bd2701e93137c9dd46d7b12ae"
+}
